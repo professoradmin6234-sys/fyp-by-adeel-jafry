@@ -21,7 +21,9 @@ export default function TeacherDashboard() {
       try {
         const data = await leaveService.getByTeacher(id);
         setLeaves(data);
+        setError("");
       } catch (e: any) {
+        setError("Unable to load teacher leaves, showing cached data.");
         const all = await leaveService.getAll();
         setLeaves(all.filter((l) => l.teacherId === id));
       }

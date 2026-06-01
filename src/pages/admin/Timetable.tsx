@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Plus, Trash2, Sparkles, FileSpreadsheet, Upload, X, CheckCircle } from "lucide-react";
 import { seedTimetable } from "../../utils/seedTimetable";
 import { timetableService } from "../../services/timetableService";
